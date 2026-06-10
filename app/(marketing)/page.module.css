@@ -1,0 +1,128 @@
+.page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-background);
+  overflow: hidden;
+}
+
+/* Top bar */
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  flex-shrink: 0;
+}
+
+.logo {
+  font-family: var(--typo-title-large-font-family);
+  font-size: clamp(var(--typo-title-medium-font-size), 4vw, var(--typo-headline-small-font-size));
+  font-weight: 700;
+  letter-spacing: var(--typo-title-large-letter-spacing);
+  color: var(--color-primary);
+}
+
+.topActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.loginLink {
+  font-family: var(--typo-label-large-font-family);
+  font-size: var(--typo-label-large-font-size);
+  font-weight: var(--typo-label-large-font-weight);
+  color: var(--color-on-surface-variant);
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: background-color 0.15s ease;
+}
+
+.loginLink:hover {
+  background-color: var(--color-surface-container);
+}
+
+/* Hero */
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 24px;
+  gap: 4px;
+}
+
+.headline {
+  font-family: var(--typo-display-small-font-family);
+  font-size: clamp(var(--typo-headline-medium-font-size), 8vw, var(--typo-display-large-font-size));
+  font-weight: 700;
+  letter-spacing: -2.2px;
+  line-height: 1.2;
+  color: var(--color-on-background);
+  max-width: 600px;
+}
+
+.headlineAccent {
+  color: var(--color-primary);
+}
+
+.subtitle {
+  font-family: var(--typo-body-large-font-family);
+  font-size: var(--typo-body-large-font-size);
+  line-height: var(--typo-body-large-line-height);
+  color: var(--color-on-surface-variant);
+  max-width: 440px;
+}
+
+.ctaGroup {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 14px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 12px 24px;
+  flex-shrink: 0;
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  color: var(--color-on-surface-variant);
+}
+
+@media (min-width: 768px) {
+  .headline {
+    letter-spacing: -2.2px;
+    max-width: 700px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+    max-width: 500px;
+  }
+}
+
+@media (max-width: 768px) {
+  .topBar {
+    padding: 0;
+    justify-content: center;
+    margin-top: auto;
+    margin-bottom: 8px;
+  }
+
+  .hero {
+    flex: none;
+    margin-bottom: auto;
+    gap: 10px;
+    padding: 0 16px;
+  }
+
+  .headline {
+    letter-spacing: -1.5px;
+  }
+}

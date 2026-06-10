@@ -1,0 +1,200 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background-color: var(--color-surface);
+  border-right: 1px solid var(--color-outline-variant);
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  z-index: 100;
+}
+
+.brand {
+  padding: 0 8px;
+  margin-bottom: 32px;
+}
+
+.brandName {
+  font-family: var(--typo-title-large-font-family);
+  font-size: var(--typo-title-large-font-size);
+  font-weight: 700;
+  letter-spacing: var(--typo-title-large-letter-spacing);
+  color: var(--color-primary);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-family: var(--typo-label-large-font-family);
+  font-size: var(--typo-label-large-font-size);
+  font-weight: var(--typo-label-large-font-weight);
+  letter-spacing: var(--typo-label-large-letter-spacing);
+  color: var(--color-on-surface-variant);
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.navLink:hover {
+  background-color: var(--color-surface-container);
+  color: var(--color-on-surface);
+}
+
+.navLinkActive {
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+}
+
+.navIcon {
+  font-size: 18px;
+  width: 24px;
+  text-align: center;
+}
+
+.userSection {
+  border-top: 1px solid var(--color-outline-variant);
+  padding-top: 16px;
+  position: relative;
+}
+
+.userRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background: none;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.15s ease;
+}
+
+.userRow:hover {
+  background-color: var(--color-surface-container);
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--typo-title-medium-font-family);
+  font-size: var(--typo-title-medium-font-size);
+  font-weight: 700;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.menu {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  background-color: var(--color-surface-container);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 8px;
+  padding: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 200;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  background: none;
+  font-family: var(--typo-label-large-font-family);
+  font-size: var(--typo-label-large-font-size);
+  font-weight: var(--typo-label-large-font-weight);
+  color: var(--color-on-surface);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.menuItem:hover {
+  background-color: var(--color-surface-container-high);
+}
+
+.userInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.userName {
+  font-family: var(--typo-title-small-font-family);
+  font-size: var(--typo-title-small-font-size);
+  font-weight: var(--typo-title-small-font-weight);
+  color: var(--color-on-surface);
+}
+
+.businessName {
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  color: var(--color-on-surface-variant);
+}
+
+/* Mobile bottom nav */
+.mobileNav {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .mobileNav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-outline-variant);
+    align-items: center;
+    justify-content: space-around;
+    z-index: 100;
+  }
+
+  .mobileNavLink {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-family: var(--typo-label-small-font-family);
+    font-size: var(--typo-label-small-font-size);
+    font-weight: var(--typo-label-small-font-weight);
+    color: var(--color-on-surface-variant);
+    text-decoration: none;
+    transition: color 0.15s ease;
+  }
+
+  .mobileNavLinkActive {
+    color: var(--color-primary);
+  }
+}

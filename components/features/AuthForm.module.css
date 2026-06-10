@@ -1,0 +1,163 @@
+.card {
+  border: none;
+  box-shadow: none;
+  background-color: var(--color-background);
+  padding: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 8px;
+}
+
+.logo {
+  font-family: var(--typo-title-large-font-family);
+  font-size: var(--typo-title-large-font-size);
+  font-weight: 700;
+  letter-spacing: var(--typo-title-large-letter-spacing);
+  color: var(--color-primary);
+  text-align: center;
+  text-decoration: none;
+  display: block;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+.heading {
+  font-family: var(--typo-title-large-font-family);
+  font-size: var(--typo-title-large-font-size);
+  font-weight: 600;
+  letter-spacing: var(--typo-title-large-letter-spacing);
+  line-height: var(--typo-title-large-line-height);
+  color: var(--color-on-surface);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.errorBanner {
+  padding: 12px;
+  border-radius: 8px;
+  background-color: var(--color-error);
+  color: var(--color-on-error);
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  font-weight: var(--typo-body-medium-font-weight);
+  text-align: center;
+}
+
+.switchText {
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  color: var(--color-on-surface-variant);
+  text-align: center;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.stepDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-outline-variant);
+  border: none;
+  padding: 0;
+}
+
+.stepDotActive {
+  background-color: var(--color-primary);
+}
+
+.backLink {
+  background: none;
+  border: none;
+  color: var(--color-on-surface-variant);
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  cursor: pointer;
+  text-align: center;
+  padding: 0;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.nameFilled input,
+input.emailFilled,
+.businessFilled input {
+  background-color: var(--color-inverse-on-surface);
+}
+
+.nameFilled input:-webkit-autofill,
+.nameFilled input:-webkit-autofill:hover,
+.nameFilled input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px inset var(--color-inverse-on-surface);
+  -webkit-text-fill-color: var(--color-on-surface);
+}
+
+input.emailFilled:-webkit-autofill,
+input.emailFilled:-webkit-autofill:hover,
+input.emailFilled:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px inset var(--color-inverse-on-surface);
+  -webkit-text-fill-color: var(--color-on-surface);
+}
+
+.businessFilled input:-webkit-autofill,
+.businessFilled input:-webkit-autofill:hover,
+.businessFilled input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px inset var(--color-inverse-on-surface);
+  -webkit-text-fill-color: var(--color-on-surface);
+}
+
+.switchLink {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.switchLink:hover {
+  text-decoration: underline;
+}
+
+.forgotLink {
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.forgotLink:hover {
+  text-decoration: underline;
+}
+
+.togglePassword {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  color: var(--color-on-surface-variant);
+  display: flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.togglePassword:hover {
+  color: var(--color-on-surface);
+}
+
+.reqItem {
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  color: var(--color-on-surface-variant);
+  margin: -8px 0 0;
+  padding-left: 4px;
+}

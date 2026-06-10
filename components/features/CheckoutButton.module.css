@@ -1,0 +1,19 @@
+.checkout {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.emailInput {
+  margin-bottom: 4px;
+}
+
+.error {
+  padding: 12px;
+  border-radius: 8px;
+  background-color: var(--color-error-container);
+  color: var(--color-on-error-container);
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  text-align: center;
+}

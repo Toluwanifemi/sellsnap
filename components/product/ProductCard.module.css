@@ -1,0 +1,42 @@
+.card {
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background-color: var(--color-surface-container);
+}
+
+.name {
+  font-family: var(--typo-title-medium-font-family);
+  font-size: var(--typo-title-medium-font-size);
+  font-weight: var(--typo-title-medium-font-weight);
+  letter-spacing: var(--typo-title-medium-letter-spacing);
+  color: var(--color-on-surface);
+  margin-bottom: 4px;
+}
+
+.price {
+  font-family: var(--typo-title-large-font-family);
+  font-size: var(--typo-title-large-font-size);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.date {
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  color: var(--color-on-surface-variant);
+  margin-bottom: 12px;
+}

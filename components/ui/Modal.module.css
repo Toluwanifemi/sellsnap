@@ -1,0 +1,44 @@
+.dialog {
+  border: none;
+  border-radius: 12px;
+  padding: 0;
+  max-width: 480px;
+  width: 90vw;
+  background-color: var(--color-surface);
+  box-shadow: 0 8px 32px hsla(0, 0%, 0%, 0.16);
+  animation: fadeIn 0.2s ease;
+}
+
+.dialog::backdrop {
+  background-color: hsla(0, 0%, 0%, 0.4);
+  animation: fadeIn 0.2s ease;
+}
+
+.content {
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-family: var(--typo-title-large-font-family);
+  font-size: var(--typo-title-large-font-size);
+  font-weight: var(--typo-title-large-font-weight);
+  letter-spacing: var(--typo-title-large-letter-spacing);
+  line-height: var(--typo-title-large-line-height);
+  color: var(--color-on-surface);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

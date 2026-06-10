@@ -1,0 +1,101 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                 String    @id @default(cuid())
+  name               String
+  email              String    @unique
+  businessName       String
+  businessCategory   String?
+  phone              String?
+  onboardingComplete Boolean   @default(false)
+  passwordHash       String
+  createdAt          DateTime  @default(now())
+  products           Product[]
+  sessions           Session[]
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([token])
+  @@index([expiresAt])
+}
+
+model Product {
+  id          String    @id @default(cuid())
+  userId      String
+  name        String
+  description String
+  price       Int
+  imageUrl    String
+  uniqueSlug  String    @unique
+  archivedAt  DateTime?
+  createdAt   DateTime  @default(now())
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  orders      Order[]
+
+  @@index([userId])
+  @@index([archivedAt])
+}
+
+model Order {
+  id                   String   @id @default(cuid())
+  productId            String
+  buyerName           String?
+  buyerEmail           String?
+  amount               Int
+  status               String   @default("pending")
+  transactionReference String   @unique
+  createdAt            DateTime @default(now())
+  product              Product     @relation(fields: [productId], references: [id])
+  payment              Payment?
+  paymentLogs          PaymentLog[]
+
+  @@index([productId])
+  @@index([createdAt])
+}
+
+model Payment {
+  id               String    @id @default(cuid())
+  orderId          String    @unique
+  gatewayReference String    @unique
+  status           String
+  paidAt           DateTime?
+  order            Order     @relation(fields: [orderId], references: [id])
+}
+
+model PaymentLog {
+  id        String   @id @default(cuid())
+  orderId   String?
+  event     String
+  message   String?
+  metadata  String?
+  createdAt DateTime @default(now())
+  order     Order?   @relation(fields: [orderId], references: [id])
+
+  @@index([orderId])
+  @@index([createdAt])
+}
+
+model PasswordResetToken {
+  id        String   @id @default(cuid())
+  email     String
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([email])
+  @@index([expiresAt])
+}

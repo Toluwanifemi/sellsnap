@@ -1,0 +1,39 @@
+.layout {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-background);
+  padding: 24px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.logo {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  font-family: var(--typo-title-large-font-family);
+  font-size: var(--typo-title-large-font-size);
+  font-weight: 700;
+  letter-spacing: var(--typo-title-large-letter-spacing);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+    padding: 24px 8px;
+  }
+
+  .logo {
+    position: static;
+    transform: none;
+    margin-bottom: 8px;
+  }
+}

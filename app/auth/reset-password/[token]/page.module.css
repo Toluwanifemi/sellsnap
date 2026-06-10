@@ -1,0 +1,68 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 8px;
+}
+
+.heading {
+  font-family: var(--typo-title-large-font-family);
+  font-size: var(--typo-title-large-font-size);
+  font-weight: 600;
+  letter-spacing: var(--typo-title-large-letter-spacing);
+  line-height: var(--typo-title-large-line-height);
+  color: var(--color-on-surface);
+  text-align: center;
+  margin: 0;
+}
+
+.text {
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  color: var(--color-on-surface-variant);
+  text-align: center;
+  margin: 0;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.errorBanner {
+  padding: 12px;
+  border-radius: 8px;
+  background-color: var(--color-error);
+  color: var(--color-on-error);
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  text-align: center;
+}
+
+.backLink {
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  color: var(--color-primary);
+  text-align: center;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.togglePassword {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  color: var(--color-on-surface-variant);
+  display: flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.togglePassword:hover {
+  color: var(--color-on-surface);
+}

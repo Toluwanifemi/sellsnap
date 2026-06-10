@@ -1,0 +1,101 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.labelRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label {
+  font-family: var(--typo-label-large-font-family);
+  font-size: var(--typo-label-large-font-size);
+  font-weight: var(--typo-label-large-font-weight);
+  letter-spacing: var(--typo-label-large-letter-spacing);
+  line-height: var(--typo-label-large-line-height);
+  color: var(--color-on-surface);
+}
+
+.inputSlot {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--color-surface-variant);
+  border-radius: 8px;
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--typo-body-large-font-family);
+  font-size: var(--typo-body-large-font-size);
+  font-weight: var(--typo-body-large-font-weight);
+  letter-spacing: var(--typo-body-large-letter-spacing);
+  line-height: var(--typo-body-large-line-height);
+  transition: border-color 0.5s ease, box-shadow 0.5s ease;
+  width: 100%;
+}
+
+.input.hasRight {
+  padding-right: 44px;
+}
+
+.rightElement {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+.input::placeholder {
+  color: var(--color-outline);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 2px 6px hsla(151, 100%, 42%, 0.1);
+}
+
+.error .input {
+  border-color: var(--color-error);
+}
+
+.error .input:focus {
+  box-shadow: 0 2px 6px hsla(358, 62%, 44%, 0.1);
+}
+
+.input:-webkit-autofill,
+.input:-webkit-autofill:hover,
+.input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px inset var(--color-surface);
+  -webkit-text-fill-color: var(--color-on-surface);
+}
+
+.errorText {
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  font-weight: var(--typo-body-small-font-weight);
+  letter-spacing: -0.3px;
+  color: var(--color-error);
+}
+
+.helperText {
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  font-weight: var(--typo-body-small-font-weight);
+  color: var(--color-on-surface-variant);
+}
+
+.textarea {
+  min-height: 100px;
+  padding: 12px;
+  resize: vertical;
+}

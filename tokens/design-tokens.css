@@ -1,0 +1,165 @@
+/* ============================================
+   Design Tokens – Auto-generated
+   Source: colour-tokens.json & design-tokens.tokens.json
+   Generated: 2026-04-18T10:13:22.767Z
+   ============================================ */
+
+/* ──────────────────────────────────────────────
+   Light Theme Color Roles (default)
+   ────────────────────────────────────────────── */
+:root {
+   --color-primary: hsl(151, 100%, 42%);
+   --color-on-primary: hsl(0, 0%, 100%);
+   --color-primary-container: hsl(146, 77%, 53%);
+   --color-on-primary-container: hsl(149, 100%, 16%);
+   --color-secondary: hsl(155, 26%, 32%);
+   --color-on-secondary: hsl(0, 0%, 100%);
+   --color-secondary-container: hsl(151, 33%, 73%);
+   --color-on-secondary-container: hsl(156, 37%, 23%);
+   --color-tertiary: hsl(152, 19%, 33%);
+   --color-on-tertiary: hsl(0, 0%, 100%);
+   --color-tertiary-container: hsl(148, 27%, 74%);
+   --color-on-tertiary-container: hsl(154, 26%, 24%);
+   --color-error: hsl(358, 62%, 44%);
+   --color-on-error: hsl(0, 0%, 100%);
+   --color-error-container: hsl(358, 100%, 82%);
+   --color-on-error-container: hsl(358, 68%, 34%);
+   --color-background: hsl(110, 100%, 99%);
+   --color-on-background: hsl(0, 0%, 11%);
+   --color-surface: hsl(0, 0%, 98%);
+   --color-on-surface: hsl(0, 0%, 11%);
+   --color-surface-variant: hsl(0, 0%, 89%);
+   --color-on-surface-variant: hsl(0, 0%, 28%);
+   --color-outline: hsl(0, 0%, 67%);
+   --color-outline-variant: hsl(0, 0%, 89%);
+   --color-inverse-surface: hsl(0, 0%, 19%);
+   --color-inverse-on-surface: hsl(0, 0%, 95%);
+   --color-inverse-primary: hsl(146, 77%, 53%);
+   --color-surface-dim: hsl(0, 0%, 85%);
+   --color-surface-bright: hsl(0, 0%, 98%);
+   --color-surface-container-lowest: hsl(0, 0%, 100%);
+   --color-surface-container-low: hsl(0, 0%, 95%);
+   --color-surface-container: hsl(0, 0%, 93%);
+   --color-surface-container-high: hsl(0, 0%, 91%);
+   --color-surface-container-highest: hsl(0, 0%, 98%);
+   --color-light-text: hsl(0, 0%, 37%);
+
+   /* ──────────────────────────────────────────
+     Typography
+     ────────────────────────────────────────── */
+   --typo-display-large-font-size: 57px;
+   --typo-display-large-font-family: 'Inter', sans-serif;
+   --typo-display-large-font-weight: 400;
+   --typo-display-large-letter-spacing: -3.5px;
+   --typo-display-large-line-height: 85.5px;
+   --typo-display-medium-font-size: 45px;
+   --typo-display-medium-font-family: 'Inter', sans-serif;
+   --typo-display-medium-font-weight: 400;
+   --typo-display-medium-letter-spacing: -3.5px;
+   --typo-display-medium-line-height: 67.5px;
+   --typo-display-small-font-size: 36px;
+   --typo-display-small-font-family: 'Inter', sans-serif;
+   --typo-display-small-font-weight: 400;
+   --typo-display-small-letter-spacing: -2.5px;
+   --typo-display-small-line-height: 54px;
+   --typo-headline-large-font-size: 32px;
+   --typo-headline-large-font-family: 'Inter', sans-serif;
+   --typo-headline-large-font-weight: 400;
+   --typo-headline-large-letter-spacing: -2.2px;
+   --typo-headline-large-line-height: 48px;
+   --typo-headline-medium-font-size: 28px;
+   --typo-headline-medium-font-family: 'Inter', sans-serif;
+   --typo-headline-medium-font-weight: 400;
+   --typo-headline-medium-letter-spacing: -2px;
+   --typo-headline-medium-line-height: 42px;
+   --typo-headline-small-font-size: 24px;
+   --typo-headline-small-font-family: 'Inter', sans-serif;
+   --typo-headline-small-font-weight: 400;
+   --typo-headline-small-letter-spacing: -1.2px;
+   --typo-headline-small-line-height: 36px;
+   --typo-title-large-font-size: 22px;
+   --typo-title-large-font-family: 'Inter', sans-serif;
+   --typo-title-large-font-weight: 400;
+   --typo-title-large-letter-spacing: -1.2px;
+   --typo-title-large-line-height: 33px;
+   --typo-title-medium-font-size: 16px;
+   --typo-title-medium-font-family: 'Inter', sans-serif;
+   --typo-title-medium-font-weight: 500;
+   --typo-title-medium-letter-spacing: -1px;
+   --typo-title-medium-line-height: 24px;
+   --typo-title-small-font-size: 14px;
+   --typo-title-small-font-family: 'Inter', sans-serif;
+   --typo-title-small-font-weight: 500;
+   --typo-title-small-letter-spacing: -0.5px;
+   --typo-title-small-line-height: 21px;
+   --typo-body-large-font-size: 1rem;
+   --typo-body-large-font-family: 'Inter', sans-serif;
+   --typo-body-large-font-weight: 400;
+   --typo-body-large-letter-spacing: -1px;
+   --typo-body-large-line-height: 24px;
+   --typo-body-medium-font-size: 0.875rem;
+   --typo-body-medium-font-family: 'Inter', sans-serif;
+   --typo-body-medium-font-weight: 500;
+   --typo-body-medium-letter-spacing: -0.5px;
+   --typo-body-medium-line-height: 21px;
+   --typo-body-small-font-size: 0.75rem;
+   --typo-body-small-font-family: 'Inter', sans-serif;
+   --typo-body-small-font-weight: 400;
+   --typo-body-small-letter-spacing: -0.3px;
+   --typo-body-small-line-height: 18px;
+   --typo-label-large-font-size: 14px;
+   --typo-label-large-font-family: 'Inter', sans-serif;
+   --typo-label-large-font-weight: 600;
+   --typo-label-large-letter-spacing: -0.5px;
+   --typo-label-large-line-height: 21px;
+   --typo-label-medium-font-size: 12px;
+   --typo-label-medium-font-family: 'Inter', sans-serif;
+   --typo-label-medium-font-weight: 600;
+   --typo-label-medium-letter-spacing: -0.5px;
+   --typo-label-medium-line-height: 18px;
+   --typo-label-small-font-size: 11px;
+   --typo-label-small-font-family: 'Inter', sans-serif;
+   --typo-label-small-font-weight: 500;
+   --typo-label-small-letter-spacing: -0.5px;
+   --typo-label-small-line-height: 16.5px;
+}
+
+/* ──────────────────────────────────────────────
+   Dark Theme Color Roles
+   ────────────────────────────────────────────── */
+[data-theme="dark"] {
+   --color-primary: hsl(151, 100%, 42%);
+   --color-on-primary: hsl(146, 100%, 11%);
+   --color-primary-container: hsl(149, 100%, 16%);
+   --color-on-primary-container: hsl(141, 100%, 69%);
+   --color-secondary: hsl(151, 33%, 73%);
+   --color-on-secondary: hsl(161, 75%, 12%);
+   --color-secondary-container: hsl(156, 37%, 23%);
+   --color-on-secondary-container: hsl(151, 57%, 84%);
+   --color-tertiary: hsl(148, 27%, 74%);
+   --color-on-tertiary: hsl(156, 42%, 15%);
+   --color-tertiary-container: hsl(154, 26%, 24%);
+   --color-on-tertiary-container: hsl(148, 48%, 85%);
+   --color-error: hsl(358, 100%, 82%);
+   --color-on-error: hsl(358, 78%, 25%);
+   --color-error-container: hsl(358, 68%, 34%);
+   --color-on-error-container: hsl(358, 100%, 90%);
+   --color-background: hsl(0, 0%, 6%);
+   --color-on-background: hsl(0, 0%, 89%);
+   --color-surface: hsl(0, 0%, 6%);
+   --color-on-surface: hsl(0, 0%, 89%);
+   --color-surface-variant: hsl(0, 0%, 28%);
+   --color-on-surface-variant: hsl(0, 0%, 78%);
+   --color-outline: hsl(0, 0%, 57%);
+   --color-outline-variant: hsl(0, 0%, 28%);
+   --color-inverse-surface: hsl(0, 0%, 89%);
+   --color-inverse-on-surface: hsl(0, 0%, 19%);
+   --color-inverse-primary: hsl(149, 100%, 21%);
+   --color-surface-dim: hsl(0, 0%, 6%);
+   --color-surface-bright: hsl(0, 0%, 24%);
+   --color-surface-container-lowest: hsl(0, 0%, 4%);
+   --color-surface-container-low: hsl(0, 0%, 11%);
+   --color-surface-container: hsl(0, 0%, 12%);
+   --color-surface-container-high: hsl(0, 0%, 17%);
+   --color-surface-container-highest: hsl(0, 0%, 22%);
+}

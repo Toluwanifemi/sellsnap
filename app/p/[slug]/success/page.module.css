@@ -1,0 +1,186 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  background-color: var(--color-background);
+}
+
+.title {
+  font-family: var(--typo-headline-medium-font-family);
+  font-size: var(--typo-headline-medium-font-size);
+  font-weight: 600;
+  letter-spacing: var(--typo-headline-medium-letter-spacing);
+  color: var(--color-on-surface);
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.message {
+  font-family: var(--typo-body-large-font-family);
+  font-size: var(--typo-body-large-font-size);
+  color: var(--color-on-surface-variant);
+  max-width: 400px;
+  margin-bottom: 8px;
+}
+
+.detail {
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+}
+
+.footer {
+  margin-top: 32px;
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  color: var(--color-on-surface-variant);
+}
+
+.footerLink {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.retryLink {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 16px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-family: var(--typo-label-large-font-family);
+  font-size: var(--typo-label-large-font-size);
+  font-weight: var(--typo-label-large-font-weight);
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.retryLink:hover {
+  opacity: 0.9;
+}
+
+.iconSuccess {
+  color: var(--color-primary);
+}
+
+.iconPending {
+  color: var(--color-on-surface-variant);
+  animation: spin 1.5s linear infinite;
+}
+
+.iconFailed {
+  color: var(--color-error);
+}
+
+.receipt {
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 400px;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 24px;
+}
+
+.receiptHeader {
+  text-align: center;
+  padding-bottom: 24px;
+  border-bottom: 1px dashed var(--color-outline-variant);
+  margin-bottom: 24px;
+}
+
+.receiptBody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.receiptRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.receiptLabel {
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  color: var(--color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.receiptValue {
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  color: var(--color-on-surface);
+  font-weight: 500;
+  text-align: right;
+  word-break: break-all;
+}
+
+.receiptAmount {
+  font-family: var(--typo-headline-small-font-family);
+  font-size: var(--typo-headline-small-font-size);
+  color: var(--color-primary);
+  font-weight: 600;
+  letter-spacing: var(--typo-headline-small-letter-spacing);
+}
+
+.printButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: 1px solid var(--color-outline);
+  background: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--typo-label-large-font-family);
+  font-size: var(--typo-label-large-font-size);
+  font-weight: var(--typo-label-large-font-weight);
+  cursor: pointer;
+  width: 100%;
+  justify-content: center;
+  transition: background 0.15s ease;
+}
+
+.printButton:hover {
+  background: var(--color-surface-container-high);
+}
+
+@media print {
+  .printButton {
+    display: none;
+  }
+
+  .page {
+    justify-content: flex-start;
+    padding-top: 48px;
+  }
+
+  .receipt {
+    border: 1px solid #ddd;
+    box-shadow: none;
+  }
+
+  .message,
+  .footer {
+    display: none;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

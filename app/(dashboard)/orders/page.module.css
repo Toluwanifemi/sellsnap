@@ -1,0 +1,204 @@
+/* ── Wrapper ────────────────────────────────── */
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Table container ────────────────────────── */
+.tableWrapper {
+  border-radius: 12px;
+  border: 1px solid var(--color-outline-variant);
+  background: var(--color-surface-container-lowest);
+  overflow: hidden;
+}
+
+/* ── Table base ─────────────────────────────── */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+/* ── Header cells ───────────────────────────── */
+.th {
+  padding: 14px 20px;
+  text-align: left;
+  background: var(--color-surface-container-low);
+  border-bottom: 1px solid var(--color-outline-variant);
+  font-family: var(--typo-label-large-font-family);
+  font-size: var(--typo-label-large-font-size);
+  font-weight: var(--typo-label-large-font-weight);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-on-surface-variant);
+  white-space: nowrap;
+}
+
+/* ── Body rows ──────────────────────────────── */
+.row {
+  transition: background 120ms ease;
+}
+
+.row:hover {
+  background: var(--color-surface-container-low);
+}
+
+.row:not(:last-child) td {
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+/* ── Body cells ─────────────────────────────── */
+.td {
+  padding: 16px 20px;
+  vertical-align: middle;
+}
+
+/* ── Cell text variants ─────────────────────── */
+.orderId {
+  font-family: var(--typo-label-large-font-family);
+  font-size: var(--typo-label-large-font-size);
+  font-weight: var(--typo-label-large-font-weight);
+  color: var(--color-on-surface-variant);
+  letter-spacing: 0.04em;
+}
+
+.productName {
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.customer {
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  font-weight: var(--typo-body-medium-font-weight);
+  color: var(--color-on-surface-variant);
+}
+
+.noEmail {
+  color: var(--color-outline);
+}
+
+.amount {
+  font-family: var(--typo-label-large-font-family);
+  font-size: var(--typo-label-large-font-size);
+  font-weight: var(--typo-label-large-font-weight);
+  color: var(--color-on-surface);
+  white-space: nowrap;
+}
+
+.date {
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  font-weight: var(--typo-body-medium-font-weight);
+  color: var(--color-on-surface-variant);
+  white-space: nowrap;
+}
+
+/* ── Row count footer ───────────────────────── */
+.count {
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  color: var(--color-on-surface-variant);
+  text-align: right;
+  margin: 0;
+}
+
+/* ── Mobile cards (hidden on desktop) ───────── */
+.mobileList {
+  display: none;
+}
+
+/* ── Mobile breakpoint ──────────────────────── */
+@media (max-width: 767px) {
+  .tableWrapper {
+    display: none;
+  }
+
+  .mobileList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .mobileCard {
+    background: var(--color-surface-container-lowest);
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .mobileTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .mobileInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+
+  .mobileProduct {
+    font-family: var(--typo-title-small-font-family);
+    font-size: var(--typo-title-small-font-size);
+    font-weight: var(--typo-title-small-font-weight);
+    color: var(--color-on-surface);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mobileId {
+    font-family: var(--typo-label-medium-font-family);
+    font-size: var(--typo-label-medium-font-size);
+    font-weight: var(--typo-label-medium-font-weight);
+    color: var(--color-on-surface-variant);
+    letter-spacing: 0.04em;
+  }
+
+  .mobileBottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 8px;
+  }
+
+  .mobileCustomer {
+    font-family: var(--typo-body-small-font-family);
+    font-size: var(--typo-body-small-font-size);
+    color: var(--color-on-surface-variant);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .mobileAmountDate {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+
+  .mobileAmount {
+    font-family: var(--typo-label-large-font-family);
+    font-size: var(--typo-label-large-font-size);
+    font-weight: var(--typo-label-large-font-weight);
+    color: var(--color-on-surface);
+  }
+
+  .mobileDate {
+    font-family: var(--typo-body-small-font-family);
+    font-size: var(--typo-body-small-font-size);
+    color: var(--color-on-surface-variant);
+  }
+}

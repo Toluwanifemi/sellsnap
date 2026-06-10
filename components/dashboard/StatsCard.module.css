@@ -1,0 +1,48 @@
+.statsCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.statsContent {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.statsLabel {
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  font-weight: var(--typo-body-small-font-weight);
+  color: var(--color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statsValue {
+  font-family: var(--typo-headline-small-font-family);
+  font-size: var(--typo-headline-small-font-size);
+  font-weight: 600;
+  letter-spacing: var(--typo-headline-small-letter-spacing);
+  line-height: var(--typo-headline-small-line-height);
+  color: var(--color-on-surface);
+}
+
+.trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--typo-body-small-font-family);
+  font-size: var(--typo-body-small-font-size);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.trendUp {
+  color: var(--color-primary);
+}
+
+.trendDown {
+  color: var(--color-error);
+}

@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+  gap: 12px;
+}
+
+.icon {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-family: var(--typo-title-large-font-family);
+  font-size: var(--typo-title-large-font-size);
+  font-weight: var(--typo-title-large-font-weight);
+  letter-spacing: var(--typo-title-large-letter-spacing);
+  line-height: var(--typo-title-large-line-height);
+  color: var(--color-on-surface);
+}
+
+.description {
+  font-family: var(--typo-body-medium-font-family);
+  font-size: var(--typo-body-medium-font-size);
+  font-weight: var(--typo-body-medium-font-weight);
+  color: var(--color-on-surface-variant);
+  max-width: 320px;
+}
+
+.action {
+  margin-top: 8px;
+}
